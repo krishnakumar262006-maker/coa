@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cache Memory Simulator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>Cache Memory Simulator (LRU | FIFO | Optimal)</header>
+  <div class="container">
+    <label>Enter Reference String (comma or space separated):</label>
+    <input type="text" id="refs" placeholder="e.g. 7 0 1 2 0 3 0 4 2 3 0 3 2">
+    
+    <label>Enter Cache Size:</label>
+    <input type="number" id="size" placeholder="e.g. 3">
+
+    <div style="display:flex;gap:10px;justify-content:center;">
+      <button onclick="runCache('lru')">LRU</button>
+      <button onclick="runCache('fifo')">FIFO</button>
+      <button onclick="runCache('optimal')">Optimal</button>
+    </div>
+
+    <button onclick="location.href='index.html'" style="margin-top:20px;">⬅ Back to Dashboard</button>
+
+    <div id="output"></div>
+  </div>
+
+  <footer>© 2025 Created by: KRISHNAKUMAR.G, MONISH.A,RUPESHWAR. A</footer>
+  <script src="script_cache.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CPU Scheduling Simulator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>CPU Scheduling Simulator (FCFS | SJF | Round Robin)</header>
+  <div class="container">
+    <label>Enter Process Details (comma-separated):</label>
+    <textarea id="processData" rows="5" placeholder="PID, Arrival, Burst
+P1, 0, 5
+P2, 1, 3
+P3, 2, 8"></textarea>
+
+    <label>Choose Algorithm:</label>
+    <select id="algorithm">
+      <option value="fcfs">First Come First Serve (FCFS)</option>
+      <option value="sjf">Shortest Job First (SJF)</option>
+      <option value="rr">Round Robin (RR)</option>
+    </select>
+
+    <label>Time Quantum (for RR only):</label>
+    <input type="number" id="quantum" value="2">
+
+    <button onclick="runScheduling()">Run Simulation</button>
+    <button onclick="location.href='index.html'">⬅ Back to Dashboard</button>
+
+    <div id="output"></div>
+  </div>
+
+  <footer>© 2025 Created by: KRISHNAKUMAR.G, MONISH.A,RUPESHWAR. A</footer>
+  <script src="script_cpu.js"></script>
+</body>
+</html>
